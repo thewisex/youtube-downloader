@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Payloads YouTube Downloader",
+  "version": "1.0.0",
+  "description": "Send the current YouTube video or playlist to Payloads YouTube Downloader.",
+  "permissions": ["tabs"],
+  "host_permissions": ["https://www.youtube.com/*", "https://youtube.com/*", "https://m.youtube.com/*", "https://youtu.be/*", "http://127.0.0.1:48292/*"],
+  "action": {
+    "default_title": "Download with Payloads",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://youtube.com/*", "https://m.youtube.com/*", "https://youtu.be/*"],
+      "js": ["youtube-button.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

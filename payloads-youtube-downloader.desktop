@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Payloads YouTube Downloader
+Comment=Download YouTube videos and playlists
+Exec=/usr/bin/bash /home/test/personal/youtube-downloader/run-payloads-youtube-downloader.sh
+Path=/home/test/personal/youtube-downloader
+Icon=/home/test/personal/youtube-downloader/payloads-youtube-downloader.svg
+Terminal=false
+Categories=Network;AudioVideo;Utility;
+Keywords=youtube;video;playlist;download;yt-dlp;payloads;
+StartupNotify=true
+NoDisplay=false
